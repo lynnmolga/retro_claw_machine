@@ -4,6 +4,10 @@ A pastel pixel arcade experience full of squishy plushies and cozy vibes.
 
 🎮 Play it here: https://lmnop1.itch.io/retro-claw-machine 🎮
 
+<img src="https://github.com/user-attachments/assets/7aa9ec8c-36ea-4579-8e2a-cd8b123e3272" width="25%" />
+
+
+
 ## Technical Implementation
 While the game feels simple and cozy, I focused on several core programming challenges to make the arcade mechanics feel authentic:
 
